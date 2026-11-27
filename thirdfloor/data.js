@@ -46,6 +46,12 @@ var APP_DATA = {
           "pitch": 0.04729533878541936,
           "rotation": 5.497787143782138,
           "target": "3-"
+        },
+        {
+          "yaw": 0.3893265026597259,
+          "pitch": 0.09800738814538512,
+          "rotation": 0,
+          "target": "4-"
         }
       ],
       "infoHotspots": [
@@ -244,12 +250,6 @@ var APP_DATA = {
           "pitch": 0.08151855715929912,
           "rotation": 0,
           "target": "0-a"
-        },
-        {
-          "yaw": 1.8921992103762566,
-          "pitch": 0.15919104094142256,
-          "rotation": 0,
-          "target": "3-"
         }
       ],
       "infoHotspots": [
